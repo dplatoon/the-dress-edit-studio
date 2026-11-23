@@ -5,3 +5,4 @@
 - [x] Stream AI try-on edits and surface gateway messages without an automatic retry.
 - [ ] Verify a real generated try-on; blocked because the workspace ran out of image credits.
 - [ ] Import up to 100 dress listings from the four user-provided stores, with source links and verified product details.
+- [ ] Connect Firecrawl in the new workspace.
