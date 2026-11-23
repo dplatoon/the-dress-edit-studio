@@ -54,7 +54,7 @@ function WardrobePage() {
       <main className="mx-auto max-w-7xl px-4 pb-16 sm:px-6 lg:px-8">
         <section className="flex flex-col justify-between gap-6 border-b border-border py-9 sm:flex-row sm:items-end sm:py-12">
           <div>
-            <p className="text-xs font-semibold uppercase text-primary">The SÉRIE edit · 06 pieces</p>
+            <p className="text-xs font-semibold uppercase text-primary">The SÉRIE edit · {WARDROBE_ITEMS.length} pieces</p>
             <h1 className="mt-3 font-serif text-4xl leading-tight sm:text-5xl">The wardrobe</h1>
             <p className="mt-3 max-w-xl text-sm leading-6 text-muted-foreground">
               Dresses for the daylight, the long table, and the last song.
@@ -103,7 +103,7 @@ function WardrobePage() {
             <p className="text-muted-foreground">
               {filteredItems.length} {filteredItems.length === 1 ? "piece" : "pieces"}
             </p>
-            <p className="hidden text-muted-foreground sm:block">Original studio capsule</p>
+            <p className="hidden text-muted-foreground sm:block">Studio capsule + 4 partner stores</p>
           </div>
 
           {filteredItems.length > 0 ? (
@@ -137,7 +137,20 @@ function WardrobePage() {
                     <div className="flex items-start justify-between gap-2 pt-3">
                       <div className="min-w-0">
                         <h2 className="font-medium leading-5">{item.name}</h2>
-                        <p className="mt-1 text-xs leading-5 text-muted-foreground">{item.note}</p>
+                        <p className="mt-1 text-xs leading-5 text-muted-foreground">
+                          {item.note}
+                          {item.price ? ` · ${item.price}` : ""}
+                        </p>
+                        {item.productUrl ? (
+                          <a
+                            href={item.productUrl}
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            className="mt-1 inline-block text-xs font-medium text-primary underline-offset-4 hover:underline"
+                          >
+                            Shop at {item.sourceName}
+                          </a>
+                        ) : null}
                       </div>
                       <Button asChild size="icon" variant="ghost" aria-label={`Try on ${item.name}`}>
                         <Link to="/studio" search={{ look: item.id }}>

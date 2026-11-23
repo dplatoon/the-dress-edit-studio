@@ -243,6 +243,14 @@ function StudioPage() {
                   {uploadedGarment ? "Your garment" : selectedItem?.name ?? "Choose a piece"}
                 </p>
               </div>
+              {!uploadedGarment && selectedItem?.productUrl ? (
+                <Button asChild size="sm" variant="outline">
+                  <a href={selectedItem.productUrl} target="_blank" rel="noopener noreferrer">
+                    Buy at {selectedItem.sourceName}
+                    {selectedItem.price ? ` · ${selectedItem.price}` : ""}
+                  </a>
+                </Button>
+              ) : null}
               {isGenerating ? (
                 <p className="inline-flex items-center gap-2 text-sm text-primary" role="status" aria-live="polite">
                   <span className="size-2 animate-pulse rounded-full bg-primary" />
@@ -328,7 +336,7 @@ function StudioPage() {
                 <p className="text-xs font-semibold uppercase text-primary">02 · Garment</p>
                 <h2 className="mt-1 font-serif text-2xl">Choose a piece</h2>
               </div>
-              <div className="grid grid-cols-2 gap-2">
+              <div className="grid max-h-96 grid-cols-2 gap-2 overflow-y-auto pr-1">
                 {WARDROBE_ITEMS.map((item) => {
                   const isSelected = !uploadedGarment && selectedItemId === item.id;
                   return (

@@ -1,0 +1,902 @@
+[
+ {
+  "id": "r001-celine-ribbed-mini-dress-white",
+  "name": "Celine Ribbed Mini Dress - White",
+  "category": "Dresses",
+  "sourceName": "Fashion Nova",
+  "productUrl": "https://www.fashionnova.com/products/celine-ribbed-mini-dress?color=white",
+  "price": "$10.00",
+  "image": "/__l5e/assets-v1/d5b013bf-fb97-49d4-ad24-7ff749596554/001-fashion-nova-celine-ribbed-mini-dress-white.jpg"
+ },
+ {
+  "id": "r002-tall-tied-to-you-mesh-mini-dress-black",
+  "name": "Tall Tied To You Mesh Mini Dress - Black",
+  "category": "Dresses",
+  "sourceName": "Fashion Nova",
+  "productUrl": "https://www.fashionnova.com/products/tall-tied-to-you-mesh-mini-dress?color=black",
+  "price": "$16.99",
+  "image": "/__l5e/assets-v1/13935220-2eba-4f45-8964-46b9322d7dcd/002-fashion-nova-tall-tied-to-you-mesh-mini-dress-black.jpg"
+ },
+ {
+  "id": "r003-all-in-love-lace-maxi-dress-black",
+  "name": "All In Love Lace Maxi Dress - Black",
+  "category": "Eveningwear",
+  "sourceName": "Fashion Nova",
+  "productUrl": "https://www.fashionnova.com/products/all-in-love-lace-maxi-dress?color=black",
+  "price": "$24.99",
+  "image": "/__l5e/assets-v1/1c6c1d50-8baa-47b0-9e23-27cfe264de54/003-fashion-nova-all-in-love-lace-maxi-dress-black.jpg"
+ },
+ {
+  "id": "r004-colette-mesh-maxi-dress-cream-combo",
+  "name": "Colette Mesh Maxi Dress - Cream/combo",
+  "category": "Eveningwear",
+  "sourceName": "Fashion Nova",
+  "productUrl": "https://www.fashionnova.com/products/colette-mesh-maxi-dress?color=cream-combo",
+  "price": "$16.99",
+  "image": "/__l5e/assets-v1/ff326a6d-9f42-4b68-924d-2e678caf17c2/004-fashion-nova-colette-mesh-maxi-dress-cream-combo.jpg"
+ },
+ {
+  "id": "r005-so-lovely-lace-micro-mini-dress-set-black",
+  "name": "So Lovely Lace Micro Mini Dress Set - Black",
+  "category": "Dresses",
+  "sourceName": "Fashion Nova",
+  "productUrl": "https://www.fashionnova.com/products/so-lovely-lace-micro-mini-dress-set?color=black",
+  "price": "$19.99",
+  "image": "/__l5e/assets-v1/9caa45d0-da2e-4ef7-8800-dc222f3f630a/005-fashion-nova-so-lovely-lace-micro-mini-dress-set-black.jpg"
+ },
+ {
+  "id": "r006-all-in-love-lace-mini-dress-black",
+  "name": "All In Love Lace Mini Dress - Black",
+  "category": "Dresses",
+  "sourceName": "Fashion Nova",
+  "productUrl": "https://www.fashionnova.com/products/all-in-love-lace-mini-dress?color=black",
+  "price": "$19.99",
+  "image": "/__l5e/assets-v1/a1c47156-5387-4819-98cc-4f81c97add35/006-fashion-nova-all-in-love-lace-mini-dress-black.jpg"
+ },
+ {
+  "id": "r007-odette-long-sleeve-mini-dress-chocolate",
+  "name": "Odette Long Sleeve Mini Dress - Chocolate",
+  "category": "Dresses",
+  "sourceName": "Fashion Nova",
+  "productUrl": "https://www.fashionnova.com/products/odette-long-sleeve-mini-dress?color=chocolate",
+  "price": "$16.99",
+  "image": "/__l5e/assets-v1/fd3b5671-2807-4ceb-8717-4b40eb01ae31/007-fashion-nova-odette-long-sleeve-mini-dress-chocolate.jpg"
+ },
+ {
+  "id": "r008-natalie-faux-leather-mini-dress-brown",
+  "name": "Natalie Faux Leather Mini Dress - Brown",
+  "category": "Dresses",
+  "sourceName": "Fashion Nova",
+  "productUrl": "https://www.fashionnova.com/products/natalie-faux-leather-mini-dress?color=brown",
+  "price": "$8.00",
+  "image": "/__l5e/assets-v1/928990b5-eda2-4753-95bb-c77e74971405/008-fashion-nova-natalie-faux-leather-mini-dress-brown.jpg"
+ },
+ {
+  "id": "r009-roxi-dress-gold",
+  "name": "Roxi Dress - Gold",
+  "category": "Dresses",
+  "sourceName": "Fashion Nova",
+  "productUrl": "https://www.fashionnova.com/products/roxi-dress?color=gold",
+  "price": "$24.99",
+  "image": "/__l5e/assets-v1/7dfe16d7-62e9-424f-b15e-32c9b309e02a/009-fashion-nova-roxi-dress-gold.jpg"
+ },
+ {
+  "id": "r010-sabina-sheer-lace-micro-mini-dress-black",
+  "name": "Sabina Sheer Lace Micro Mini Dress - Black",
+  "category": "Dresses",
+  "sourceName": "Fashion Nova",
+  "productUrl": "https://www.fashionnova.com/products/sabina-sheer-lace-micro-mini-dress?color=black",
+  "price": "$19.99",
+  "image": "/__l5e/assets-v1/b09cb11e-764f-46f2-b1dd-51487ac20d32/010-fashion-nova-sabina-sheer-lace-micro-mini-dress-black.jpg"
+ },
+ {
+  "id": "r011-lexi-leopard-maxi-dress-leopard",
+  "name": "Lexi Leopard Maxi Dress - Leopard",
+  "category": "Eveningwear",
+  "sourceName": "Fashion Nova",
+  "productUrl": "https://www.fashionnova.com/products/lexi-leopard-maxi-dress?color=leopard",
+  "price": "$24.99",
+  "image": "/__l5e/assets-v1/d49f0a50-154c-4781-816c-4753efec91d2/011-fashion-nova-lexi-leopard-maxi-dress-leopard.jpg"
+ },
+ {
+  "id": "r012-liliana-lace-micro-mini-dress-red",
+  "name": "Liliana Lace Micro Mini Dress - Red",
+  "category": "Dresses",
+  "sourceName": "Fashion Nova",
+  "productUrl": "https://www.fashionnova.com/products/liliana-lace-micro-mini-dress?color=red",
+  "price": "$19.99",
+  "image": "/__l5e/assets-v1/c2decd44-3d13-4aed-bf14-28e43ccb0df6/012-fashion-nova-liliana-lace-micro-mini-dress-red.jpg"
+ },
+ {
+  "id": "r013-anaya-mini-dress-black",
+  "name": "Anaya Mini Dress - Black",
+  "category": "Dresses",
+  "sourceName": "Fashion Nova",
+  "productUrl": "https://www.fashionnova.com/products/anaya-mini-dress?color=black",
+  "price": "$10.99",
+  "image": "/__l5e/assets-v1/e92fd866-f30a-48e7-ae48-067195dae301/013-fashion-nova-anaya-mini-dress-black.jpg"
+ },
+ {
+  "id": "r014-liliana-lace-micro-mini-dress-black",
+  "name": "Liliana Lace Micro Mini Dress - Black",
+  "category": "Dresses",
+  "sourceName": "Fashion Nova",
+  "productUrl": "https://www.fashionnova.com/products/liliana-lace-micro-mini-dress?color=black",
+  "price": "$24.99",
+  "image": "/__l5e/assets-v1/5c1dd291-3d52-4273-aa77-562f4658ba3b/014-fashion-nova-liliana-lace-micro-mini-dress-black.jpg"
+ },
+ {
+  "id": "r015-kara-sequin-mini-dress-black",
+  "name": "Kara Sequin Mini Dress - Black",
+  "category": "Eveningwear",
+  "sourceName": "Fashion Nova",
+  "productUrl": "https://www.fashionnova.com/products/kara-sequin-mini-dress?color=black",
+  "price": "$14.99",
+  "image": "/__l5e/assets-v1/40aec7b2-6695-456a-ad03-8c1fd60473a4/015-fashion-nova-kara-sequin-mini-dress-black.jpg"
+ },
+ {
+  "id": "r016-bombshell-hardware-maxi-dress-cream",
+  "name": "Bombshell Hardware Maxi Dress - Cream",
+  "category": "Eveningwear",
+  "sourceName": "Fashion Nova",
+  "productUrl": "https://www.fashionnova.com/products/bombshell-hardware-maxi-dress?color=cream",
+  "price": "$19.99",
+  "image": "/__l5e/assets-v1/194850f9-4598-4b2a-9ab5-25101dce8029/016-fashion-nova-bombshell-hardware-maxi-dress-cream.jpg"
+ },
+ {
+  "id": "r017-you-re-mine-lace-maxi-dress-black",
+  "name": "You're Mine Lace Maxi Dress - Black",
+  "category": "Eveningwear",
+  "sourceName": "Fashion Nova",
+  "productUrl": "https://www.fashionnova.com/products/youre-mine-lace-maxi-dress?color=black",
+  "price": "$24.99",
+  "image": "/__l5e/assets-v1/39909b2b-2347-46ec-8a7c-8588536d422d/017-fashion-nova-you-re-mine-lace-maxi-dress-black.jpg"
+ },
+ {
+  "id": "r018-tall-all-in-love-lace-mini-dress-black",
+  "name": "Tall All In Love Lace Mini Dress - Black",
+  "category": "Dresses",
+  "sourceName": "Fashion Nova",
+  "productUrl": "https://www.fashionnova.com/products/tall-all-in-love-lace-mini-dress?color=black",
+  "price": "$19.99",
+  "image": "/__l5e/assets-v1/91c1f1c6-18ce-494d-bbb2-de5c6ac6afbe/018-fashion-nova-tall-all-in-love-lace-mini-dress-black.jpg"
+ },
+ {
+  "id": "r019-kendra-lace-mini-dress-black",
+  "name": "Kendra Lace Mini Dress - Black",
+  "category": "Dresses",
+  "sourceName": "Fashion Nova",
+  "productUrl": "https://www.fashionnova.com/products/kendra-lace-mini-dress?color=black",
+  "price": "$16.99",
+  "image": "/__l5e/assets-v1/93656d54-d8a5-497d-8f88-f00ebf8456af/019-fashion-nova-kendra-lace-mini-dress-black.jpg"
+ },
+ {
+  "id": "r020-all-in-love-lace-mini-dress-red",
+  "name": "All In Love Lace Mini Dress - Red",
+  "category": "Dresses",
+  "sourceName": "Fashion Nova",
+  "productUrl": "https://www.fashionnova.com/products/all-in-love-lace-mini-dress?color=red",
+  "price": "$19.99",
+  "image": "/__l5e/assets-v1/343e300f-7b3f-4318-9cbe-d957f1adf5ac/020-fashion-nova-all-in-love-lace-mini-dress-red.jpg"
+ },
+ {
+  "id": "r021-kimora-lace-micro-mini-dress-mauve",
+  "name": "Kimora Lace Micro Mini Dress - Mauve",
+  "category": "Dresses",
+  "sourceName": "Fashion Nova",
+  "productUrl": "https://www.fashionnova.com/products/kimora-lace-micro-mini-dress?color=mauve",
+  "price": "$16.99",
+  "image": "/__l5e/assets-v1/d1c4f5cc-d520-404a-b42e-5b94c8b64fdf/021-fashion-nova-kimora-lace-micro-mini-dress-mauve.jpg"
+ },
+ {
+  "id": "r022-tall-so-lovely-lace-micro-mini-dress-set-black",
+  "name": "Tall So Lovely Lace Micro Mini Dress Set - Black",
+  "category": "Dresses",
+  "sourceName": "Fashion Nova",
+  "productUrl": "https://www.fashionnova.com/products/tall-so-lovely-lace-micro-mini-dress-set?color=black",
+  "price": "$19.99",
+  "image": "/__l5e/assets-v1/01c82614-dbe7-4f4f-8ee4-5a22b329cfdd/022-fashion-nova-tall-so-lovely-lace-micro-mini-dress-set-black.jpg"
+ },
+ {
+  "id": "r023-fall-leaves-faux-leather-midi-dress-burgundy",
+  "name": "Fall Leaves Faux Leather Midi Dress - Burgundy",
+  "category": "Dresses",
+  "sourceName": "Fashion Nova",
+  "productUrl": "https://www.fashionnova.com/products/fall-leaves-faux-leather-midi-dress?color=burgundy",
+  "price": "$19.99",
+  "image": "/__l5e/assets-v1/6658bd3d-89fc-4712-a8d1-1bfdf96755e5/023-fashion-nova-fall-leaves-faux-leather-midi-dress-burgundy.jpg"
+ },
+ {
+  "id": "r024-liliana-lace-micro-mini-dress-chocolate",
+  "name": "Liliana Lace Micro Mini Dress - Chocolate",
+  "category": "Dresses",
+  "sourceName": "Fashion Nova",
+  "productUrl": "https://www.fashionnova.com/products/liliana-lace-micro-mini-dress?color=chocolate",
+  "price": "$19.99",
+  "image": "/__l5e/assets-v1/70611c4c-14bb-4c89-9ca9-f5edc9ce9257/024-fashion-nova-liliana-lace-micro-mini-dress-chocolate.jpg"
+ },
+ {
+  "id": "r025-champagne-wishes-lace-micro-mini-dress-red",
+  "name": "Champagne Wishes Lace Micro Mini Dress - Red",
+  "category": "Dresses",
+  "sourceName": "Fashion Nova",
+  "productUrl": "https://www.fashionnova.com/products/champagne-wishes-lace-micro-mini-dress?color=red",
+  "price": "$20.99",
+  "image": "/__l5e/assets-v1/b2c1d2ff-8ba4-4eda-8b5c-56201267fc86/025-fashion-nova-champagne-wishes-lace-micro-mini-dress-red.jpg"
+ },
+ {
+  "id": "r026-crave-the-chaos-rhinestone-mesh-mini-dress-black",
+  "name": "Crave The Chaos Rhinestone Mesh Mini Dress - Black",
+  "category": "Dresses",
+  "sourceName": "Fashion Nova",
+  "productUrl": "https://www.fashionnova.com/products/crave-the-chaos-rhinestone-mesh-mini-dress?color=black",
+  "price": "$29.99",
+  "image": "/__l5e/assets-v1/584253f8-1c1a-409b-9daa-1e87c7ba9efa/026-fashion-nova-crave-the-chaos-rhinestone-mesh-mini-dress-black.jpg"
+ },
+ {
+  "id": "r027-aria-animal-print-micro-mini-dress-brown-combo",
+  "name": "Aria Animal Print Micro Mini Dress - Brown/combo",
+  "category": "Dresses",
+  "sourceName": "Fashion Nova",
+  "productUrl": "https://www.fashionnova.com/products/aria-animal-print-micro-mini-dress?color=brown-combo",
+  "price": "$19.99",
+  "image": "/__l5e/assets-v1/0b837964-0f56-4611-98de-86139c183190/027-fashion-nova-aria-animal-print-micro-mini-dress-brown-combo.jpg"
+ },
+ {
+  "id": "r028-anna-seamless-mini-dress-black",
+  "name": "Anna Seamless Mini Dress - Black",
+  "category": "Dresses",
+  "sourceName": "Fashion Nova",
+  "productUrl": "https://www.fashionnova.com/products/anna-seamless-mini-dress?color=black",
+  "price": "$9.99",
+  "image": "/__l5e/assets-v1/3beebc26-a2f8-4651-aead-a2ec6cfb6590/028-fashion-nova-anna-seamless-mini-dress-black.jpg"
+ },
+ {
+  "id": "r029-kacy-mesh-mini-dress-brown-combo",
+  "name": "Kacy Mesh Mini Dress - Brown/combo",
+  "category": "Dresses",
+  "sourceName": "Fashion Nova",
+  "productUrl": "https://www.fashionnova.com/products/kacy-mesh-mini-dress?color=brown-combo",
+  "price": "$14.99",
+  "image": "/__l5e/assets-v1/b9236e5f-f219-419c-8c70-f9b8bddd6150/029-fashion-nova-kacy-mesh-mini-dress-brown-combo.jpg"
+ },
+ {
+  "id": "r030-raelynn-mesh-mini-dress-black",
+  "name": "Raelynn Mesh Mini Dress - Black",
+  "category": "Dresses",
+  "sourceName": "Fashion Nova",
+  "productUrl": "https://www.fashionnova.com/products/raelynn-mesh-mini-dress?color=black",
+  "price": "$19.99",
+  "image": "/__l5e/assets-v1/e611bbc2-f32d-403e-8441-2be25f432ef4/030-fashion-nova-raelynn-mesh-mini-dress-black.jpg"
+ },
+ {
+  "id": "r031-all-in-love-lace-maxi-dress-white",
+  "name": "All In Love Lace Maxi Dress - White",
+  "category": "Eveningwear",
+  "sourceName": "Fashion Nova",
+  "productUrl": "https://www.fashionnova.com/products/all-in-love-lace-maxi-dress?color=white",
+  "price": "$24.99",
+  "image": "/__l5e/assets-v1/74127dad-5865-4757-b9b5-2cc89ae8596a/031-fashion-nova-all-in-love-lace-maxi-dress-white.jpg"
+ },
+ {
+  "id": "r032-celeste-snatched-halter-mini-dress-black",
+  "name": "Celeste Snatched Halter Mini Dress - Black",
+  "category": "Dresses",
+  "sourceName": "Fashion Nova",
+  "productUrl": "https://www.fashionnova.com/products/celeste-snatched-halter-mini-dress?color=black",
+  "price": "$19.99",
+  "image": "/__l5e/assets-v1/52d82367-b251-412f-b3c1-642376e8e1f3/032-fashion-nova-celeste-snatched-halter-mini-dress-black.jpg"
+ },
+ {
+  "id": "r033-ashlynn-lace-up-mini-dress-chocolate",
+  "name": "Ashlynn Lace Up Mini Dress - Chocolate",
+  "category": "Dresses",
+  "sourceName": "Fashion Nova",
+  "productUrl": "https://www.fashionnova.com/products/ashlynn-lace-up-mini-dress?color=chocolate",
+  "price": "$19.99",
+  "image": "/__l5e/assets-v1/407e8b5b-ad66-4e1f-bf67-713275a6e40d/033-fashion-nova-ashlynn-lace-up-mini-dress-chocolate.jpg"
+ },
+ {
+  "id": "r034-amaya-leopard-lace-chiffon-maxi-dress-leopard",
+  "name": "Amaya Leopard Lace Chiffon Maxi Dress - Leopard",
+  "category": "Eveningwear",
+  "sourceName": "Fashion Nova",
+  "productUrl": "https://www.fashionnova.com/products/amaya-leopard-lace-chiffon-maxi-dress?color=leopard",
+  "price": "$24.99",
+  "image": "/__l5e/assets-v1/457153bd-2062-444d-bb2a-537867ffd18a/034-fashion-nova-amaya-leopard-lace-chiffon-maxi-dress-leopard.jpg"
+ },
+ {
+  "id": "r035-natalie-faux-leather-mini-dress-black",
+  "name": "Natalie Faux Leather Mini Dress - Black",
+  "category": "Dresses",
+  "sourceName": "Fashion Nova",
+  "productUrl": "https://www.fashionnova.com/products/natalie-faux-leather-mini-dress?color=black",
+  "price": "$8.00",
+  "image": "/__l5e/assets-v1/cbe1adf3-5536-4aea-9a72-3cece6495bee/035-fashion-nova-natalie-faux-leather-mini-dress-black.jpg"
+ },
+ {
+  "id": "r036-all-in-love-lace-mini-dress-white",
+  "name": "All In Love Lace Mini Dress - White",
+  "category": "Dresses",
+  "sourceName": "Fashion Nova",
+  "productUrl": "https://www.fashionnova.com/products/all-in-love-lace-mini-dress?color=white",
+  "price": "$19.99",
+  "image": "/__l5e/assets-v1/8390892b-83f8-4b33-9b07-17f82ea590cf/036-fashion-nova-all-in-love-lace-mini-dress-white.jpg"
+ },
+ {
+  "id": "r037-princess-beaded-mini-dress-black",
+  "name": "Princess Beaded Mini Dress - Black",
+  "category": "Dresses",
+  "sourceName": "Fashion Nova",
+  "productUrl": "https://www.fashionnova.com/products/princess-beaded-mini-dress?color=black",
+  "price": "$34.99",
+  "image": "/__l5e/assets-v1/7243f9e5-67f7-41ce-a9a9-0187fd9f298f/037-fashion-nova-princess-beaded-mini-dress-black.jpg"
+ },
+ {
+  "id": "r038-all-or-nothing-lace-micro-mini-dress-black",
+  "name": "All Or Nothing Lace Micro Mini Dress - Black",
+  "category": "Dresses",
+  "sourceName": "Fashion Nova",
+  "productUrl": "https://www.fashionnova.com/products/all-or-nothing-lace-micro-mini-dress?color=black",
+  "price": "$20.99",
+  "image": "/__l5e/assets-v1/89d22a14-590d-427a-884c-b76e5ddbda30/038-fashion-nova-all-or-nothing-lace-micro-mini-dress-black.jpg"
+ },
+ {
+  "id": "r039-crave-more-bandage-mini-dress-black",
+  "name": "Crave More Bandage Mini Dress - Black",
+  "category": "Dresses",
+  "sourceName": "Fashion Nova",
+  "productUrl": "https://www.fashionnova.com/products/crave-more-bandage-mini-dress?color=black",
+  "price": "$22.99",
+  "image": "/__l5e/assets-v1/a3bf2ebf-e5e4-4b14-ba36-28caba4fe600/039-fashion-nova-crave-more-bandage-mini-dress-black.jpg"
+ },
+ {
+  "id": "r040-vibes-on-vibes-one-shoulder-dress-black",
+  "name": "Vibes On Vibes One Shoulder Dress - Black",
+  "category": "Dresses",
+  "sourceName": "Fashion Nova",
+  "productUrl": "https://www.fashionnova.com/products/vibes-on-vibes-one-shoulder-dress?color=black",
+  "price": "$14.99",
+  "image": "/__l5e/assets-v1/7199ce9b-e33d-44d4-bde6-0ac521ae3ee6/040-fashion-nova-vibes-on-vibes-one-shoulder-dress-black.jpg"
+ },
+ {
+  "id": "r041-mrs-miami-slinky-mini-dress-orange",
+  "name": "Mrs. Miami Slinky Mini Dress - Orange",
+  "category": "Dresses",
+  "sourceName": "Fashion Nova",
+  "productUrl": "https://www.fashionnova.com/products/mrs-miami-slinky-mini-dress?color=orange",
+  "price": "$19.99",
+  "image": "/__l5e/assets-v1/c57f1f54-28d5-48ee-8727-b6c950958871/041-fashion-nova-mrs-miami-slinky-mini-dress-orange.jpg"
+ },
+ {
+  "id": "r042-zebra-sequin-jersey-strapless-mini-dress-black-combo",
+  "name": "Zebra Sequin Jersey Strapless Mini Dress - Black/combo",
+  "category": "Eveningwear",
+  "sourceName": "Fashion Nova",
+  "productUrl": "https://www.fashionnova.com/products/zebra-sequin-jersey-strapless-mini-dress?color=black-combo",
+  "price": "$21.99",
+  "image": "/__l5e/assets-v1/4772fdf6-e7ca-485b-8d94-e477f42c62e8/042-fashion-nova-zebra-sequin-jersey-strapless-mini-dress-black-combo.jpg"
+ },
+ {
+  "id": "r043-janelle-bandage-micro-mini-dress-black",
+  "name": "Janelle Bandage Micro Mini Dress - Black",
+  "category": "Dresses",
+  "sourceName": "Fashion Nova",
+  "productUrl": "https://www.fashionnova.com/products/janelle-bandage-micro-mini-dress?color=black",
+  "price": "$19.99",
+  "image": "/__l5e/assets-v1/b65556d3-393f-40a2-adf7-e0c610ec7fa5/043-fashion-nova-janelle-bandage-micro-mini-dress-black.jpg"
+ },
+ {
+  "id": "r044-odette-long-sleeve-mini-dress-slate-grey",
+  "name": "Odette Long Sleeve Mini Dress - Slate Grey",
+  "category": "Dresses",
+  "sourceName": "Fashion Nova",
+  "productUrl": "https://www.fashionnova.com/products/odette-long-sleeve-mini-dress?color=slate-grey",
+  "price": "$16.99",
+  "image": "/__l5e/assets-v1/49d901e5-9c28-4663-9d83-5e91df74dd40/044-fashion-nova-odette-long-sleeve-mini-dress-slate-grey.jpg"
+ },
+ {
+  "id": "r045-keke-ruched-deep-v-midi-dress-black",
+  "name": "Keke Ruched Deep V Midi Dress - Black",
+  "category": "Dresses",
+  "sourceName": "Fashion Nova",
+  "productUrl": "https://www.fashionnova.com/products/keke-ruched-deep-v-midi-dress?color=black",
+  "price": "$19.99",
+  "image": "/__l5e/assets-v1/20b32654-e568-4c4d-bff4-90b8082263b7/045-fashion-nova-keke-ruched-deep-v-midi-dress-black.jpg"
+ },
+ {
+  "id": "r046-tied-to-you-mesh-micro-mini-dress-black",
+  "name": "Tied To You Mesh Micro Mini Dress - Black",
+  "category": "Dresses",
+  "sourceName": "Fashion Nova",
+  "productUrl": "https://www.fashionnova.com/products/tied-to-you-mesh-micro-mini-dress?color=black",
+  "price": "$19.99",
+  "image": "/__l5e/assets-v1/86d69f77-6e88-4b56-b4a7-58726a2d747f/046-fashion-nova-tied-to-you-mesh-micro-mini-dress-black.jpg"
+ },
+ {
+  "id": "r047-after-dark-halter-mini-dress-black",
+  "name": "After Dark Halter Mini Dress - Black",
+  "category": "Dresses",
+  "sourceName": "Fashion Nova",
+  "productUrl": "https://www.fashionnova.com/products/after-dark-halter-mini-dress?color=black",
+  "price": "$19.99",
+  "image": "/__l5e/assets-v1/7bad6a49-c839-48f7-8953-269f350d8f35/047-fashion-nova-after-dark-halter-mini-dress-black.jpg"
+ },
+ {
+  "id": "r048-cleo-lace-micro-mini-dress-chocolate",
+  "name": "Cleo Lace Micro Mini Dress - Chocolate",
+  "category": "Dresses",
+  "sourceName": "Fashion Nova",
+  "productUrl": "https://www.fashionnova.com/products/cleo-lace-micro-mini-dress?color=chocolate",
+  "price": "$14.99",
+  "image": "/__l5e/assets-v1/0944555c-387e-46a6-9dc0-f43d026215bd/048-fashion-nova-cleo-lace-micro-mini-dress-chocolate.jpg"
+ },
+ {
+  "id": "r049-leila-leopard-lace-micro-mini-dress-white-combo",
+  "name": "Leila Leopard Lace Micro Mini Dress - White/combo",
+  "category": "Dresses",
+  "sourceName": "Fashion Nova",
+  "productUrl": "https://www.fashionnova.com/products/leila-leopard-lace-micro-mini-dress?color=white-combo",
+  "price": "$19.99",
+  "image": "/__l5e/assets-v1/492b66f9-12bc-45aa-bc26-28dafeba4eb2/049-fashion-nova-leila-leopard-lace-micro-mini-dress-white-combo.jpg"
+ },
+ {
+  "id": "r050-sparkle-city-embellished-mini-dress-blue",
+  "name": "Sparkle City Embellished Mini Dress - Blue",
+  "category": "Dresses",
+  "sourceName": "Fashion Nova",
+  "productUrl": "https://www.fashionnova.com/products/sparkle-city-embellished-mini-dress?color=blue",
+  "price": "$26.99",
+  "image": "/__l5e/assets-v1/74273f52-5aec-4890-8b7d-0cdec90356bc/050-fashion-nova-sparkle-city-embellished-mini-dress-blue.jpg"
+ },
+ {
+  "id": "r051-sparkle-city-embellished-mini-dress-black",
+  "name": "Sparkle City Embellished Mini Dress - Black",
+  "category": "Dresses",
+  "sourceName": "Fashion Nova",
+  "productUrl": "https://www.fashionnova.com/products/sparkle-city-embellished-mini-dress?color=black",
+  "price": "$26.99",
+  "image": "/__l5e/assets-v1/15173d5c-f6a2-40f7-8dce-d9e4d113ab77/051-fashion-nova-sparkle-city-embellished-mini-dress-black.jpg"
+ },
+ {
+  "id": "r052-gabbi-cut-out-mini-dress-black",
+  "name": "Gabbi Cut Out Mini Dress - Black",
+  "category": "Dresses",
+  "sourceName": "Fashion Nova",
+  "productUrl": "https://www.fashionnova.com/products/gabbi-cut-out-mini-dress?color=black",
+  "price": "$16.99",
+  "image": "/__l5e/assets-v1/69825ea5-222b-443a-9bba-af2a28cacb89/052-fashion-nova-gabbi-cut-out-mini-dress-black.jpg"
+ },
+ {
+  "id": "r053-backless-pencil-dress",
+  "name": "Backless Pencil Dress",
+  "category": "Dresses",
+  "sourceName": "Savana",
+  "productUrl": "https://www.savana.com/details/backless-pencil-dress-2419512",
+  "price": "",
+  "image": "/__l5e/assets-v1/c9a06281-b451-4fb6-b765-23558bcbd992/053-savana-backless-pencil-dress.webp"
+ },
+ {
+  "id": "r054-shimmer-cocktail-dress",
+  "name": "Shimmer Cocktail Dress",
+  "category": "Eveningwear",
+  "sourceName": "Savana",
+  "productUrl": "https://www.savana.com/details/shimmer-cocktail-dress-1497222",
+  "price": "",
+  "image": "/__l5e/assets-v1/9a4be46c-ee75-40a3-8301-2d0f448b0077/054-savana-shimmer-cocktail-dress.webp"
+ },
+ {
+  "id": "r055-gathered-slip-dress",
+  "name": "Gathered Slip Dress",
+  "category": "Dresses",
+  "sourceName": "Savana",
+  "productUrl": "https://www.savana.com/details/gathered-slip-dress-2392502",
+  "price": "",
+  "image": "/__l5e/assets-v1/9c4e6a3e-09ce-40d9-b8a3-5103526c05bc/055-savana-gathered-slip-dress.webp"
+ },
+ {
+  "id": "r056-twist-a-line-dress",
+  "name": "Twist A-Line Dress",
+  "category": "Dresses",
+  "sourceName": "Savana",
+  "productUrl": "https://www.savana.com/details/twist-a-line-dress-2246102",
+  "price": "",
+  "image": "/__l5e/assets-v1/7b0c596f-c715-49a4-98d8-d70a57e689e6/056-savana-twist-a-line-dress.webp"
+ },
+ {
+  "id": "r057-draped-bodycon-dress",
+  "name": "Draped Bodycon Dress",
+  "category": "Dresses",
+  "sourceName": "Savana",
+  "productUrl": "https://www.savana.com/details/draped-bodycon-dress-2043172",
+  "price": "",
+  "image": "/__l5e/assets-v1/d3b93eb7-fcdb-4a72-b2ee-f8f93051dba4/057-savana-draped-bodycon-dress.webp"
+ },
+ {
+  "id": "r058-sheer-cocktail-dress",
+  "name": "Sheer Cocktail Dress",
+  "category": "Eveningwear",
+  "sourceName": "Savana",
+  "productUrl": "https://www.savana.com/details/sheer-cocktail-dress-2416252",
+  "price": "",
+  "image": "/__l5e/assets-v1/26cf6fa6-5bde-40a6-a20c-0c497d4f7556/058-savana-sheer-cocktail-dress.webp"
+ },
+ {
+  "id": "r059-contrast-knit-dress",
+  "name": "Contrast Knit Dress",
+  "category": "Dresses",
+  "sourceName": "Savana",
+  "productUrl": "https://www.savana.com/details/contrast-knit-dress-2500112",
+  "price": "",
+  "image": "/__l5e/assets-v1/96cb588b-a0d4-4ffe-b9e6-23ee8be95655/059-savana-contrast-knit-dress.webp"
+ },
+ {
+  "id": "r060-cutout-slip-dress",
+  "name": "Cutout Slip Dress",
+  "category": "Dresses",
+  "sourceName": "Savana",
+  "productUrl": "https://www.savana.com/details/cutout-slip-dress-2470042",
+  "price": "",
+  "image": "/__l5e/assets-v1/1e73dfd3-98b7-430e-a1f8-fac4ce672534/060-savana-cutout-slip-dress.webp"
+ },
+ {
+  "id": "r061-sheer-a-line-dress",
+  "name": "Sheer A-Line Dress",
+  "category": "Dresses",
+  "sourceName": "Savana",
+  "productUrl": "https://www.savana.com/details/sheer-a-line-dress-2145762",
+  "price": "",
+  "image": "/__l5e/assets-v1/f2418f1e-2a93-4fe1-bc47-0bd4a3f8eff5/061-savana-sheer-a-line-dress.webp"
+ },
+ {
+  "id": "r062-asymmetric-tube-dress",
+  "name": "Asymmetric Tube Dress",
+  "category": "Dresses",
+  "sourceName": "Savana",
+  "productUrl": "https://www.savana.com/details/asymmetric-tube-dress-1846462",
+  "price": "",
+  "image": "/__l5e/assets-v1/4ff27fc3-6947-470c-8abd-60147dc9634b/062-savana-asymmetric-tube-dress.webp"
+ },
+ {
+  "id": "r063-ruffle-slip-dress",
+  "name": "Ruffle Slip Dress",
+  "category": "Dresses",
+  "sourceName": "Savana",
+  "productUrl": "https://www.savana.com/details/ruffle-slip-dress-2107522",
+  "price": "",
+  "image": "/__l5e/assets-v1/b5477620-5f5d-4877-8079-df42ee93c675/063-savana-ruffle-slip-dress.webp"
+ },
+ {
+  "id": "r064-lace-bodycon-dress",
+  "name": "Lace Bodycon Dress",
+  "category": "Dresses",
+  "sourceName": "Savana",
+  "productUrl": "https://www.savana.com/details/lace-bodycon-dress-1722382",
+  "price": "",
+  "image": "/__l5e/assets-v1/276ae1c2-ad8a-4f41-bb47-4d7c3b7ac81b/064-savana-lace-bodycon-dress.webp"
+ },
+ {
+  "id": "r065-plus-size-draped-a-line-dress",
+  "name": "Plus Size Draped A-Line Dress",
+  "category": "Dresses",
+  "sourceName": "Savana",
+  "productUrl": "https://www.savana.com/details/plus-size-draped-a-line-dress-2465862",
+  "price": "",
+  "image": "/__l5e/assets-v1/1ad8ad56-b522-45a4-b552-cca7c6837496/065-savana-plus-size-draped-a-line-dress.webp"
+ },
+ {
+  "id": "r066-bow-a-line-dress",
+  "name": "Bow A-Line Dress",
+  "category": "Dresses",
+  "sourceName": "Savana",
+  "productUrl": "https://www.savana.com/details/bow-a-line-dress-2162362",
+  "price": "",
+  "image": "/__l5e/assets-v1/4a285126-9301-4eae-be5b-5534eaa5fce9/066-savana-bow-a-line-dress.webp"
+ },
+ {
+  "id": "r067-3d-floral-tube-dress",
+  "name": "3D Floral Tube Dress",
+  "category": "Dresses",
+  "sourceName": "Savana",
+  "productUrl": "https://www.savana.com/details/3d-floral-tube-dress-2259212",
+  "price": "",
+  "image": "/__l5e/assets-v1/35dab723-8c98-4614-ae53-8a76e1326a5f/067-savana-3d-floral-tube-dress.webp"
+ },
+ {
+  "id": "r068-cutout-a-line-dress",
+  "name": "Cutout A-Line Dress",
+  "category": "Dresses",
+  "sourceName": "Savana",
+  "productUrl": "https://www.savana.com/details/cutout-a-line-dress-2491062",
+  "price": "",
+  "image": "/__l5e/assets-v1/a9bce9bf-d929-45a7-83fe-9fda8a8618e1/068-savana-cutout-a-line-dress.webp"
+ },
+ {
+  "id": "r069-backless-tank-dress",
+  "name": "Backless Tank Dress",
+  "category": "Dresses",
+  "sourceName": "Savana",
+  "productUrl": "https://www.savana.com/details/backless-tank-dress-2296892",
+  "price": "",
+  "image": "/__l5e/assets-v1/54f143c8-ad8b-44e9-832d-6bde1420bb2f/069-savana-backless-tank-dress.webp"
+ },
+ {
+  "id": "r070-ruffle-fishtail-dress",
+  "name": "Ruffle Fishtail Dress",
+  "category": "Eveningwear",
+  "sourceName": "Savana",
+  "productUrl": "https://www.savana.com/details/ruffle-fishtail-dress-2253242",
+  "price": "",
+  "image": "/__l5e/assets-v1/de598f28-9da8-42f9-929d-1c7545891c94/070-savana-ruffle-fishtail-dress.webp"
+ },
+ {
+  "id": "r071-backless-a-line-dress",
+  "name": "Backless A-Line Dress",
+  "category": "Dresses",
+  "sourceName": "Savana",
+  "productUrl": "https://www.savana.com/details/backless-a-line-dress-2354842",
+  "price": "",
+  "image": "/__l5e/assets-v1/36aa4cd1-ac90-4b03-a745-80036f2d0b24/071-savana-backless-a-line-dress.webp"
+ },
+ {
+  "id": "r072-gathered-fishtail-dress",
+  "name": "Gathered Fishtail Dress",
+  "category": "Eveningwear",
+  "sourceName": "Savana",
+  "productUrl": "https://www.savana.com/details/gathered-fishtail-dress-2483882",
+  "price": "",
+  "image": "/__l5e/assets-v1/505bfe4f-bcad-4de6-ae72-c2ec4b1a8f0c/072-savana-gathered-fishtail-dress.webp"
+ },
+ {
+  "id": "r073-sheer-a-line-dress",
+  "name": "Sheer A-Line Dress",
+  "category": "Dresses",
+  "sourceName": "Savana",
+  "productUrl": "https://www.savana.com/details/sheer-a-line-dress-2399042",
+  "price": "",
+  "image": "/__l5e/assets-v1/74a02fde-9c36-409d-9a62-db166d2ac1a6/073-savana-sheer-a-line-dress.webp"
+ },
+ {
+  "id": "r074-sheer-a-line-dress",
+  "name": "Sheer A-Line Dress",
+  "category": "Dresses",
+  "sourceName": "Savana",
+  "productUrl": "https://www.savana.com/details/sheer-a-line-dress-2446312",
+  "price": "",
+  "image": "/__l5e/assets-v1/ed595d03-c122-4d45-b8e4-0d4ea55db1c2/074-savana-sheer-a-line-dress.webp"
+ },
+ {
+  "id": "r075-cable-knit-dress",
+  "name": "Cable Knit Dress",
+  "category": "Dresses",
+  "sourceName": "Savana",
+  "productUrl": "https://www.savana.com/details/cable-knit-dress-2403322",
+  "price": "",
+  "image": "/__l5e/assets-v1/881912c6-618f-4525-a08c-b5c6fe0f6942/075-savana-cable-knit-dress.webp"
+ },
+ {
+  "id": "r076-ruffle-slip-dress",
+  "name": "Ruffle Slip Dress",
+  "category": "Dresses",
+  "sourceName": "Savana",
+  "productUrl": "https://www.savana.com/details/ruffle-slip-dress-2247672",
+  "price": "",
+  "image": "/__l5e/assets-v1/fbd1d6f8-44a8-4d4d-b8c5-ab3179584587/076-savana-ruffle-slip-dress.webp"
+ },
+ {
+  "id": "r077-sheer-bodycon-dress",
+  "name": "Sheer Bodycon Dress",
+  "category": "Dresses",
+  "sourceName": "Savana",
+  "productUrl": "https://www.savana.com/details/sheer-bodycon-dress-2023282",
+  "price": "",
+  "image": "/__l5e/assets-v1/223231f4-5bc9-4633-8acc-df1bae19bfdb/077-savana-sheer-bodycon-dress.webp"
+ },
+ {
+  "id": "r078-sheer-fishtail-dress",
+  "name": "Sheer Fishtail Dress",
+  "category": "Eveningwear",
+  "sourceName": "Savana",
+  "productUrl": "https://www.savana.com/details/sheer-fishtail-dress-2380772",
+  "price": "1,1921,59025",
+  "image": "/__l5e/assets-v1/aff70f97-469d-4800-b771-7a0b9694a313/078-savana-sheer-fishtail-dress.webp"
+ },
+ {
+  "id": "r079-2-part-night-dress",
+  "name": "2 Part Night Dress",
+  "category": "Dresses",
+  "sourceName": "Dreams Fashion BD",
+  "productUrl": "https://dreamsfashionbd.com/product/2-part-night-dress/",
+  "price": "900.00৳",
+  "image": "/__l5e/assets-v1/50e1cf75-d804-438c-8ec3-31efeb3899df/079-dreams-fashion-bd-2-part-night-dress.jpg"
+ },
+ {
+  "id": "r080-2-part-night-dress",
+  "name": "2 Part Night Dress",
+  "category": "Dresses",
+  "sourceName": "Dreams Fashion BD",
+  "productUrl": "https://dreamsfashionbd.com/product/2-part-night-dress-2/",
+  "price": "900.00৳",
+  "image": "/__l5e/assets-v1/70bea61e-ce6d-4c95-b78e-5773a0cdc287/080-dreams-fashion-bd-2-part-night-dress.jpg"
+ },
+ {
+  "id": "r081-2-part-night-dress-for-women",
+  "name": "2 Part Night Dress For Women",
+  "category": "Dresses",
+  "sourceName": "Dreams Fashion BD",
+  "productUrl": "https://dreamsfashionbd.com/product/2-part-night-dress-for-women/",
+  "price": "900.00৳",
+  "image": "/__l5e/assets-v1/8cff2210-84b2-4b03-8fe9-f17d6e0ec6a4/081-dreams-fashion-bd-2-part-night-dress-for-women.jpg"
+ },
+ {
+  "id": "r082-2-part-women-long-bathrobe-robe-with-belt",
+  "name": "2 Part Women Long Bathrobe Robe With Belt",
+  "category": "Dresses",
+  "sourceName": "Dreams Fashion BD",
+  "productUrl": "https://dreamsfashionbd.com/product/2-part-women-long-bathrobe-robe-with-belt/",
+  "price": "1,500.00৳",
+  "image": "/__l5e/assets-v1/7c57cb9f-eae5-4b67-9f5d-46accdfd978c/082-dreams-fashion-bd-2-part-women-long-bathrobe-robe-with-belt.png"
+ },
+ {
+  "id": "r083-butterfly-design-woman-night-dress",
+  "name": "Butterfly Design Woman Night Dress",
+  "category": "Dresses",
+  "sourceName": "Dreams Fashion BD",
+  "productUrl": "https://dreamsfashionbd.com/product/butterfly-design-woman-night-dress/",
+  "price": "600.00৳",
+  "image": "/__l5e/assets-v1/a81ad3e1-5c5b-4a97-b77a-a24e7c8abd9e/083-dreams-fashion-bd-butterfly-design-woman-night-dress.jpg"
+ },
+ {
+  "id": "r084-comfortable-2-part-night-dress",
+  "name": "Comfortable 2 Part Night Dress",
+  "category": "Dresses",
+  "sourceName": "Dreams Fashion BD",
+  "productUrl": "https://dreamsfashionbd.com/product/comfortable-2-part-night-dress/",
+  "price": "900.00৳",
+  "image": "/__l5e/assets-v1/d775e053-0745-4c62-9aef-e0a3c57fdd01/084-dreams-fashion-bd-comfortable-2-part-night-dress.png"
+ },
+ {
+  "id": "r085-comfortable-2-part-night-dress-for-women",
+  "name": "Comfortable 2 Part Night Dress For Women",
+  "category": "Dresses",
+  "sourceName": "Dreams Fashion BD",
+  "productUrl": "https://dreamsfashionbd.com/product/comfortable-2-part-night-dress-for-women/",
+  "price": "999.00৳",
+  "image": "/__l5e/assets-v1/0cb1eb18-16c8-4b42-84fa-43682e5b93bb/085-dreams-fashion-bd-comfortable-2-part-night-dress-for-women.png"
+ },
+ {
+  "id": "r086-fashionable-and-beautiful-night-dress-for-woman",
+  "name": "Fashionable And Beautiful Night Dress For Woman",
+  "category": "Dresses",
+  "sourceName": "Dreams Fashion BD",
+  "productUrl": "https://dreamsfashionbd.com/product/fashionable-and-beautiful-night-dress-for-woman/",
+  "price": "550.00৳",
+  "image": "/__l5e/assets-v1/e5904656-ca36-4275-8763-32c133a7d4dc/086-dreams-fashion-bd-fashionable-and-beautiful-night-dress-for-woman.jpg"
+ },
+ {
+  "id": "r087-fashionable-sexy-night-dress-for-woman",
+  "name": "Fashionable Sexy Night Dress For Woman",
+  "category": "Dresses",
+  "sourceName": "Dreams Fashion BD",
+  "productUrl": "https://dreamsfashionbd.com/product/fashionable-sexy-night-dress-for-woman/",
+  "price": "500.00৳",
+  "image": "/__l5e/assets-v1/c42da98c-3fd9-4d9a-8aec-4e61f528b0f9/087-dreams-fashion-bd-fashionable-sexy-night-dress-for-woman.png"
+ },
+ {
+  "id": "r088-stylish-nighty-for-women",
+  "name": "Stylish Nighty For Women",
+  "category": "Dresses",
+  "sourceName": "Dreams Fashion BD",
+  "productUrl": "https://dreamsfashionbd.com/product/stylish-nighty-for-women/",
+  "price": "650.00৳",
+  "image": "/__l5e/assets-v1/188246e8-8a0a-4895-bfbf-a6e8efe1c30d/088-dreams-fashion-bd-stylish-nighty-for-women.jpg"
+ },
+ {
+  "id": "r089-stylish-sexy-night-dress-for-women",
+  "name": "Stylish Sexy Night Dress For Women",
+  "category": "Dresses",
+  "sourceName": "Dreams Fashion BD",
+  "productUrl": "https://dreamsfashionbd.com/product/stylish-sexy-night-dress-for-women/",
+  "price": "350.00৳",
+  "image": "/__l5e/assets-v1/244a8566-6470-4dcb-b671-c87b39526dce/089-dreams-fashion-bd-stylish-sexy-night-dress-for-women.jpg"
+ },
+ {
+  "id": "r090-here-now-satin-babydoll-night-dress",
+  "name": "HERE&NOW Satin Babydoll Night Dress",
+  "category": "Dresses",
+  "sourceName": "Myntra",
+  "productUrl": "https://www.myntra.com/baby-dolls/here%26now/herenow-satin-babydoll-night-dress/47457200/buy",
+  "price": "",
+  "image": "/__l5e/assets-v1/b0af62e6-5b7c-4a2c-83fc-7bb46ac9445b/090-myntra-here-now-satin-babydoll-night-dress.jpg"
+ },
+ {
+  "id": "r091-herryqeal-women-net-baby-doll-with-g-string-panty",
+  "name": "Herryqeal Women Net Baby Doll with G-String Panty",
+  "category": "Dresses",
+  "sourceName": "Myntra",
+  "productUrl": "https://www.myntra.com/baby-dolls/herryqeal/herryqeal-women-net-baby-doll-with-g-string-panty/37646355/buy",
+  "price": "",
+  "image": "/__l5e/assets-v1/f9c688ab-2034-464b-bfe8-b4ad3611ca76/091-myntra-herryqeal-women-net-baby-doll-with-g-string-panty.jpg"
+ },
+ {
+  "id": "r092-chia-fashions-poly-chiffon-baby-doll",
+  "name": "chia fashions Poly Chiffon Baby Doll",
+  "category": "Dresses",
+  "sourceName": "Myntra",
+  "productUrl": "https://www.myntra.com/baby-dolls/chia+fashions/chia-fashions-poly-chiffon-baby-doll/41067737/buy",
+  "price": "",
+  "image": "/__l5e/assets-v1/3d71c601-c392-487a-b679-79be75b9fe87/092-myntra-chia-fashions-poly-chiffon-baby-doll.jpg"
+ },
+ {
+  "id": "r093-buybuddy-satin-halter-neck-baby-doll",
+  "name": "BUYBUDDY Satin Halter Neck Baby Doll",
+  "category": "Dresses",
+  "sourceName": "Myntra",
+  "productUrl": "https://www.myntra.com/baby-dolls/buybuddy/buybuddy-satin-halter-neck-baby-doll/48193657/buy",
+  "price": "",
+  "image": "/__l5e/assets-v1/b9abedd5-8607-4516-a0ea-ef86c0b592f5/093-myntra-buybuddy-satin-halter-neck-baby-doll.jpg"
+ },
+ {
+  "id": "r094-ucollection-women-elegant-2-piece-satin-and-lace-babydoll-ca",
+  "name": "Ucollection Women Elegant 2-Piece Satin and Lace Babydoll Cami & Shorts Nightwear Set",
+  "category": "Dresses",
+  "sourceName": "Myntra",
+  "productUrl": "https://www.myntra.com/baby-dolls/ucollection/ucollection-women-elegant-2-piece-satin-and-lace-babydoll-cami--shorts-nightwear-set/47449611/buy",
+  "price": "",
+  "image": "/__l5e/assets-v1/234d441e-daa6-4ccb-bd46-b64a84deb65e/094-myntra-ucollection-women-elegant-2-piece-satin-and-lace-babydoll-ca.jpg"
+ },
+ {
+  "id": "r095-dressberry-baby-doll",
+  "name": "DressBerry Baby Doll",
+  "category": "Dresses",
+  "sourceName": "Myntra",
+  "productUrl": "https://www.myntra.com/baby-dolls/dressberry/dressberry-baby-doll/33431322/buy",
+  "price": "",
+  "image": "/__l5e/assets-v1/b4c606c5-ab1d-454b-bf00-1f3c4192b73b/095-myntra-dressberry-baby-doll.jpg"
+ },
+ {
+  "id": "r096-broiden-self-design-shoulder-straps-baby-doll",
+  "name": "Broiden Self Design Shoulder Straps Baby Doll",
+  "category": "Dresses",
+  "sourceName": "Myntra",
+  "productUrl": "https://www.myntra.com/baby-dolls/broiden/broiden-self-design-shoulder-straps-baby-doll/28371830/buy",
+  "price": "",
+  "image": "/__l5e/assets-v1/5fff066a-afe3-49d2-b600-c4d645be972a/096-myntra-broiden-self-design-shoulder-straps-baby-doll.jpg"
+ },
+ {
+  "id": "r097-herryqeal-baby-doll",
+  "name": "Herryqeal Baby Doll",
+  "category": "Dresses",
+  "sourceName": "Myntra",
+  "productUrl": "https://www.myntra.com/baby-dolls/herryqeal/herryqeal-baby-doll/47052486/buy",
+  "price": "",
+  "image": "/__l5e/assets-v1/4ff4aac9-4296-472d-877c-471bf550ae26/097-myntra-herryqeal-baby-doll.jpg"
+ },
+ {
+  "id": "r098-newba-net-halter-neck-printed-baby-doll",
+  "name": "NEWBA Net Halter Neck Printed Baby Doll",
+  "category": "Dresses",
+  "sourceName": "Myntra",
+  "productUrl": "https://www.myntra.com/baby-dolls/newba/newba-net-halter-neck-printed-baby-doll/45806715/buy",
+  "price": "",
+  "image": "/__l5e/assets-v1/bf1e9a6a-c3e6-46bb-8368-6e4c402c70bc/098-myntra-newba-net-halter-neck-printed-baby-doll.jpg"
+ },
+ {
+  "id": "r099-here-now-satin-baby-doll",
+  "name": "HERE&NOW Satin Baby Doll",
+  "category": "Dresses",
+  "sourceName": "Myntra",
+  "productUrl": "https://www.myntra.com/baby-dolls/here%26now/herenow-satin-baby-doll/47561630/buy",
+  "price": "",
+  "image": "/__l5e/assets-v1/0d7a75df-c61c-4915-956d-589dee724c00/099-myntra-here-now-satin-baby-doll.jpg"
+ },
+ {
+  "id": "r100-buybuddy-net-baby-doll",
+  "name": "BUYBUDDY Net Baby Doll",
+  "category": "Dresses",
+  "sourceName": "Myntra",
+  "productUrl": "https://www.myntra.com/baby-dolls/buybuddy/buybuddy-net-baby-doll/48236854/buy",
+  "price": "374",
+  "image": "/__l5e/assets-v1/33da098c-d758-41ae-bba2-89f83f2f5dd4/100-myntra-buybuddy-net-baby-doll.jpg"
+ }
+]

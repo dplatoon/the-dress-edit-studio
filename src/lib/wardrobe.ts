@@ -1,3 +1,5 @@
+import retailerCatalog from "./retailer-catalog.json";
+
 export type WardrobeCategory = "Dresses" | "Eveningwear" | "Swimwear";
 
 export type WardrobeItem = {
@@ -9,6 +11,9 @@ export type WardrobeItem = {
   fabric: string;
   color: string;
   image: string;
+  sourceName?: string;
+  productUrl?: string;
+  price?: string;
 };
 
 export type StudioModel = {
@@ -45,7 +50,7 @@ export const GARMENT_FABRICS = [
   "other fabric",
 ] as const;
 
-export const WARDROBE_ITEMS: WardrobeItem[] = [
+const STUDIO_ITEMS: WardrobeItem[] = [
   {
     id: "rouge-mini",
     name: "Ruby Sequin Mini",
@@ -107,6 +112,22 @@ export const WARDROBE_ITEMS: WardrobeItem[] = [
     image: "/try-on/garments/teal-bikini-set.jpg",
   },
 ];
+
+const RETAILER_ITEMS: WardrobeItem[] = retailerCatalog.map((item) => ({
+  id: item.id,
+  name: item.name,
+  category: item.category === "Eveningwear" ? "Eveningwear" : "Dresses",
+  note: item.sourceName,
+  cut: "the silhouette shown in the store photo",
+  fabric: "the fabric shown in the store photo",
+  color: "the colors shown in the store photo",
+  image: item.image,
+  sourceName: item.sourceName,
+  productUrl: item.productUrl,
+  ...(item.price ? { price: item.price } : {}),
+}));
+
+export const WARDROBE_ITEMS: WardrobeItem[] = [...STUDIO_ITEMS, ...RETAILER_ITEMS];
 
 export const STUDIO_MODELS: StudioModel[] = [
   {
