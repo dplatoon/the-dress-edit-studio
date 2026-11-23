@@ -167,6 +167,7 @@ function StudioPage() {
       const form = new FormData();
       form.append("image[]", personImage, personImage.name);
       form.append("image[]", garmentImage, garmentImage.name);
+      form.append("personMode", uploadedPerson ? "face" : "studio-model");
       form.append("stream", "true");
 
       if (uploadedGarment) {
@@ -313,7 +314,7 @@ function StudioPage() {
                 type="file"
                 accept="image/jpeg,image/png,image/webp"
                 className="sr-only"
-                aria-label="Upload your photo"
+                aria-label="Upload a face photo"
                 onChange={(event) => readUpload(event, "person")}
               />
               <Button
@@ -324,11 +325,13 @@ function StudioPage() {
               >
                 <span className="inline-flex items-center gap-2">
                   <Upload aria-hidden="true" />
-                  {uploadedPerson ? uploadedPerson.name : "Upload your photo"}
+                  {uploadedPerson ? uploadedPerson.name : "Upload a face photo"}
                 </span>
                 <span className="text-xs text-muted-foreground">JPG · PNG · WebP</span>
               </Button>
-              <p className="mt-2 text-xs text-muted-foreground">Use an adult photo you have permission to use. Up to 8 MB.</p>
+              <p className="mt-2 text-xs text-muted-foreground">
+                Use a clear face photo you have permission to use. The full figure and pose are AI-generated, so body shape may differ. Up to 8 MB.
+              </p>
             </div>
 
             <div>

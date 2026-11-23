@@ -96,15 +96,7 @@ export async function streamImage(
   }
 
   if (streamError) throw new Error(streamError);
-  if (!sawAnyEvent) {
-    const replay = await send(false);
-    if (!replay.ok) throw new Error(await responseError(replay));
-    const payload = (await replay.json()) as { data?: Array<{ b64_json?: string }> };
-    const base64 = payload.data?.[0]?.b64_json;
-    if (!base64) throw new Error("The image service returned no try-on image.");
-    onFrame(`data:image/png;base64,${base64}`, true);
-    return;
-  }
+  if (!sawAnyEvent) throw new Error("The image service returned no try-on preview.");
 
   if (!sawCompleted) throw new Error("Try-on ended before the finished image arrived.");
 }

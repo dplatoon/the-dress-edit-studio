@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 
-import { editImage, imageSettings } from "@/lib/image-gateway.server";
+import { buildTryOnPrompt } from "@/lib/try-on-prompt";
 import {
   GARMENT_CUTS,
   GARMENT_FABRICS,
@@ -19,22 +19,6 @@ function jsonError(message: string, status: number) {
 
 function isImageFile(value: FormDataEntryValue | null): value is File {
   return value instanceof File && ACCEPTED_IMAGE_TYPES.has(value.type);
-}
-
-function tryOnPrompt(garment: { category: string; cut: string; fabric: string; color: string }) {
-  const coverageGuidance =
-    garment.category === "Swimwear"
-      ? "Preserve the swim garment's original coverage, straps, cut, and lining; keep the result suitable for a luxury resortwear catalog."
-      : "Keep the garment's original coverage and construction; do not add accessories, logos, or styling that hides its details.";
-
-  return [
-    "Create a photorealistic luxury fashion catalog photograph showing a woman wearing the garment from the references.",
-    "Reference image 1 is the person: preserve her identity, facial features, skin tone, hairstyle, body proportions, pose, and camera angle as closely as possible.",
-    `Reference image 2 is the garment: reproduce its ${garment.color} color, ${garment.cut} silhouette, ${garment.fabric} texture, neckline, seams, straps, hemline, and visible construction accurately.`,
-    "Fit the garment naturally to the person's body with believable fabric tension, folds, and drape; preserve authentic skin tones and natural skin texture.",
-    coverageGuidance,
-    "Keep the original studio setting and lighting coherent, with a full-body editorial framing and no additional people.",
-  ].join(" ");
 }
 
 export const Route = createFileRoute("/api/try-on")({
@@ -100,37 +84,42 @@ export const Route = createFileRoute("/api/try-on")({
           return jsonError("Choose a wardrobe piece or upload a garment image.", 400);
         }
 
-        const apiKey = process.env["LOVABLE_API_KEY"];
-        if (!apiKey) return jsonError("Image rendering is not configured for this project.", 500);
-
-        const upstreamForm = new FormData();
-        upstreamForm.append("image[]", personImage, personImage.name);
-        upstreamForm.append("image[]", garmentImage, garmentImage.name);
-        upstreamForm.append("prompt", tryOnPrompt(garmentDetails));
-        upstreamForm.append("size", "1024x1536");
-        upstreamForm.set("stream", incomingForm.get("stream") === "false" ? "false" : "true");
-
-        let upstream: Response;
-        try {
-          upstream = await editImage({ ...imageSettings, apiKey }, upstreamForm);
-        } catch (error) {
-          const message = error instanceof Error ? error.message : "The image service could not be reached.";
-          return jsonError(message, 502);
+        const personMode = incomingForm.get("personMode");
+        if (personMode !== "face" && personMode !== "studio-model") {
+          return jsonError("Choose a face photo or a studio model.", 400);
         }
 
-        const headers = new Headers({
-          "Content-Type": upstream.headers.get("Content-Type") ?? "application/octet-stream",
-          "Cache-Control": "no-cache, no-transform",
-        });
-        upstream.headers.forEach((value, name) => {
-          if (name.toLowerCase().startsWith("x-lovable-aig-")) headers.set(name, value);
-        });
+        const stream = incomingForm.get("stream") !== "false";
+        const payload = {
+          model: "openai/gpt-image-2.5-sunburst" as const,
+          image: [personImage, garmentImage],
+          prompt: buildTryOnPrompt(garmentDetails, personMode),
+          size: "1024x1536",
+          stream,
+          ...(stream ? { partial_images: 1 } : {}),
+        };
 
-        return new Response(upstream.body, {
-          status: upstream.status,
-          statusText: upstream.statusText,
-          headers,
-        });
+        try {
+          const { editImage, editImageStream } = await import("@lovable.dev/ai-gateway");
+          if (stream) {
+            const generated = await editImageStream(payload, { signal: request.signal });
+            return generated.toResponse();
+          }
+
+          const generated = await editImage(payload, { signal: request.signal });
+          return Response.json(generated);
+        } catch (error) {
+          const message = error instanceof Error ? error.message : "The image service could not be reached.";
+          const statusValue =
+            error !== null && typeof error === "object" && "httpStatus" in error
+              ? error["httpStatus"]
+              : undefined;
+          const status =
+            typeof statusValue === "number" && statusValue >= 400 && statusValue <= 599
+              ? statusValue
+              : 502;
+          return jsonError(message, status);
+        }
       },
     },
   },
