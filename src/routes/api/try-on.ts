@@ -95,7 +95,6 @@ export const Route = createFileRoute("/api/try-on")({
           image: [personImage, garmentImage],
           prompt: buildTryOnPrompt(garmentDetails, personMode),
           size: "1024x1536",
-          stream,
           ...(stream ? { partial_images: 1 } : {}),
         };
 
