@@ -32,3 +32,5 @@ use the editor.
 ## App architecture
 
 Keep wardrobe and preset-model data browser-safe; handle streamed try-on image edits in a same-origin TanStack server route so gateway secrets stay server-side.
+
+Keep authentication on Lovable Cloud Auth, share session state from the root, and keep sign-in public at `/auth`; this makes account access consistent without adding protected data routes.
