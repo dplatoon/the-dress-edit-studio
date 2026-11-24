@@ -7,4 +7,5 @@
 - [x] Import 100 dress listings from the four user-provided stores, with source links and verified product details.
 - [x] Connect Firecrawl in the new workspace after the move.
 - [x] Add email sign-up and sign-in (no profile data), with Google and Lovable options.
-- [ ] Adapt try-on to use a face-only photo to generate a complete figure in the selected dress or swimwear.
+- [x] Adapt try-on to use a face-only photo to generate a complete figure in the selected dress or swimwear.
+- [x] Add body silhouette and background scene choices to the fitting room and generated prompt.

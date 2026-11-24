@@ -6,6 +6,14 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { SiteHeader } from "@/components/try-on/site-header";
+import {
+  BODY_SILHOUETTES,
+  TRY_ON_SCENES,
+  isBodySilhouette,
+  isTryOnScene,
+  type BodySilhouette,
+  type TryOnScene,
+} from "@/lib/try-on-prompt";
 import { streamImage } from "@/lib/stream-image";
 import {
   GARMENT_CUTS,
@@ -44,6 +52,21 @@ export const Route = createFileRoute("/studio")({
 const MAX_IMAGE_BYTES = 8 * 1024 * 1024;
 const ACCEPTED_IMAGE_TYPES = ["image/jpeg", "image/png", "image/webp"];
 
+const BODY_SILHOUETTE_LABELS: Record<BodySilhouette, string> = {
+  natural: "Editorial natural",
+  curvy: "Curvy",
+  athletic: "Athletic",
+  petite: "Petite",
+  tall: "Tall",
+};
+
+const SCENE_LABELS: Record<TryOnScene, string> = {
+  studio: "Minimalist studio",
+  beach: "Sunset beach resort",
+  gala: "Gala & red carpet",
+  penthouse: "Urban penthouse",
+};
+
 function useObjectUrl(file: File | null) {
   const [objectUrl, setObjectUrl] = useState<string | null>(null);
 
@@ -78,6 +101,8 @@ function StudioPage() {
   const [customCategory, setCustomCategory] = useState<WardrobeCategory>("Dresses");
   const [customCut, setCustomCut] = useState<(typeof GARMENT_CUTS)[number]>("bodycon mini");
   const [customFabric, setCustomFabric] = useState<(typeof GARMENT_FABRICS)[number]>("silk");
+  const [bodySilhouette, setBodySilhouette] = useState<BodySilhouette>("natural");
+  const [scene, setScene] = useState<TryOnScene>("studio");
   const [uploadError, setUploadError] = useState("");
   const [generationError, setGenerationError] = useState("");
   const [isGenerating, setIsGenerating] = useState(false);
@@ -138,6 +163,22 @@ function StudioPage() {
     setIsFinalImage(false);
   }
 
+  function updateBodySilhouette(value: string) {
+    if (!isBodySilhouette(value)) return;
+    setBodySilhouette(value);
+    setGenerationError("");
+    setResultImage(null);
+    setIsFinalImage(false);
+  }
+
+  function updateScene(value: string) {
+    if (!isTryOnScene(value)) return;
+    setScene(value);
+    setGenerationError("");
+    setResultImage(null);
+    setIsFinalImage(false);
+  }
+
   async function createTryOn() {
     if (isGenerating) return;
     if (!uploadedPerson && !selectedModel) {
@@ -168,6 +209,8 @@ function StudioPage() {
       form.append("image[]", personImage, personImage.name);
       form.append("image[]", garmentImage, garmentImage.name);
       form.append("personMode", uploadedPerson ? "face" : "studio-model");
+      form.append("bodySilhouette", bodySilhouette);
+      form.append("scene", scene);
       form.append("stream", "true");
 
       if (uploadedGarment) {
@@ -334,9 +377,57 @@ function StudioPage() {
               </p>
             </div>
 
+            <section
+              aria-label="Styling and atmosphere"
+              className="space-y-3 border-y border-border py-4"
+            >
+              <div>
+                <p className="text-xs font-semibold uppercase text-primary">02 · Styling</p>
+                <h2 className="mt-1 font-serif text-2xl">Shape & setting</h2>
+              </div>
+              <div className={uploadedPerson ? "grid gap-3 sm:grid-cols-2" : "space-y-3"}>
+                {uploadedPerson ? (
+                  <label className="block space-y-1.5 text-xs font-medium">
+                    Body silhouette
+                    <Select
+                      value={bodySilhouette}
+                      onValueChange={updateBodySilhouette}
+                      disabled={isGenerating}
+                    >
+                      <SelectTrigger aria-label="Body silhouette">
+                        <SelectValue />
+                      </SelectTrigger>
+                      <SelectContent>
+                        {BODY_SILHOUETTES.map((value) => (
+                          <SelectItem key={value} value={value}>
+                            {BODY_SILHOUETTE_LABELS[value]}
+                          </SelectItem>
+                        ))}
+                      </SelectContent>
+                    </Select>
+                  </label>
+                ) : null}
+                <label className="block space-y-1.5 text-xs font-medium">
+                  Background scene
+                  <Select value={scene} onValueChange={updateScene} disabled={isGenerating}>
+                    <SelectTrigger aria-label="Background scene">
+                      <SelectValue />
+                    </SelectTrigger>
+                    <SelectContent>
+                      {TRY_ON_SCENES.map((value) => (
+                        <SelectItem key={value} value={value}>
+                          {SCENE_LABELS[value]}
+                        </SelectItem>
+                      ))}
+                    </SelectContent>
+                  </Select>
+                </label>
+              </div>
+            </section>
+
             <div>
               <div className="mb-3">
-                <p className="text-xs font-semibold uppercase text-primary">02 · Garment</p>
+                <p className="text-xs font-semibold uppercase text-primary">03 · Garment</p>
                 <h2 className="mt-1 font-serif text-2xl">Choose a piece</h2>
               </div>
               <div className="grid max-h-96 grid-cols-2 gap-2 overflow-y-auto pr-1">

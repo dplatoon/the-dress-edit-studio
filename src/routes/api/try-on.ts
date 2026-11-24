@@ -1,6 +1,6 @@
 import { createFileRoute } from "@tanstack/react-router";
 
-import { buildTryOnPrompt } from "@/lib/try-on-prompt";
+import { buildTryOnPrompt, isBodySilhouette, isTryOnScene } from "@/lib/try-on-prompt";
 import {
   GARMENT_CUTS,
   GARMENT_FABRICS,
@@ -89,11 +89,22 @@ export const Route = createFileRoute("/api/try-on")({
           return jsonError("Choose a face photo or a studio model.", 400);
         }
 
+        const bodySilhouette = incomingForm.get("bodySilhouette");
+        const scene = incomingForm.get("scene");
+        if (
+          typeof bodySilhouette !== "string" ||
+          !isBodySilhouette(bodySilhouette) ||
+          typeof scene !== "string" ||
+          !isTryOnScene(scene)
+        ) {
+          return jsonError("Choose a body silhouette and background scene.", 400);
+        }
+
         const stream = incomingForm.get("stream") !== "false";
         const payload = {
           model: "openai/gpt-image-2.5-sunburst" as const,
           image: [personImage, garmentImage],
-          prompt: buildTryOnPrompt(garmentDetails, personMode),
+          prompt: buildTryOnPrompt(garmentDetails, personMode, bodySilhouette, scene),
           size: "1024x1536",
           ...(stream ? { partial_images: 1 } : {}),
         };
