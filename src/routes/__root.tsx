@@ -12,7 +12,9 @@ import { useEffect, type ReactNode } from "react";
 
 import appCss from "../styles.css?url";
 import { AuthProvider } from "@/components/auth/auth-provider";
+import { ShellErrorBoundary } from "@/components/try-on/shell-error-boundary";
 import { reportLovableError } from "../lib/lovable-error-reporting";
+import { clearBundleReloadFlag } from "../lib/bundle-recovery";
 
 function NotFoundComponent() {
   return (
@@ -124,7 +126,7 @@ function RootShell({ children }: { children: ReactNode }) {
         <HeadContent />
       </head>
       <body>
-        {children}
+        <ShellErrorBoundary>{children}</ShellErrorBoundary>
         <Scripts />
       </body>
     </html>
@@ -133,6 +135,12 @@ function RootShell({ children }: { children: ReactNode }) {
 
 function RootComponent() {
   const { queryClient } = Route.useRouteContext();
+
+  // The shell rendered, so the bundle in this tab is good: allow one reload
+  // again if a later navigation hits a stale chunk.
+  useEffect(() => {
+    clearBundleReloadFlag();
+  }, []);
 
   return (
     <QueryClientProvider client={queryClient}>

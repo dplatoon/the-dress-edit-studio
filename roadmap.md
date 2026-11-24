@@ -9,3 +9,4 @@
 - [x] Add email sign-up and sign-in (no profile data), with Google and Lovable options.
 - [x] Adapt try-on to use a face-only photo to generate a complete figure in the selected dress or swimwear.
 - [x] Add body silhouette and background scene choices to the fitting room and generated prompt.
+- [x] Keep a stale bundle from blanking the studio: shell error boundary reloads once, then offers a recovery panel.
