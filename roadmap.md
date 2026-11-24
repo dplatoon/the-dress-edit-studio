@@ -5,7 +5,7 @@
 - [x] Stream AI try-on edits and surface gateway messages without an automatic retry.
 - [ ] Verify a real generated try-on; blocked because the workspace ran out of image credits.
 - [x] Import 100 dress listings from the four user-provided stores, with source links and verified product details.
-- [x] Connect Firecrawl in the new workspace after the move.
+- [x] Connect Firecrawl again in the newest workspace after the move; credentials verified against the connector gateway.
 - [x] Add email sign-up and sign-in (no profile data), with Google and Lovable options.
 - [x] Adapt try-on to use a face-only photo to generate a complete figure in the selected dress or swimwear.
 - [x] Add body silhouette and background scene choices to the fitting room and generated prompt.
