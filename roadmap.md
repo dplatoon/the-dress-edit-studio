@@ -3,7 +3,7 @@
 - [x] Replace the blank home page with an original editorial wardrobe and category filters.
 - [x] Add four diverse preset studio models and photo/garment upload controls.
 - [x] Stream AI try-on edits and surface gateway messages without an automatic retry.
-- [ ] Verify a real generated try-on; blocked because the workspace ran out of image credits.
+- [x] Verify a real generated try-on using a Fashion Nova dress listing and the silhouette and scene controls.
 - [x] Import 100 dress listings from the four user-provided stores, with source links and verified product details.
 - [x] Connect Firecrawl again in the newest workspace after the move; credentials verified against the connector gateway.
 - [x] Add email sign-up and sign-in (no profile data), with Google and Lovable options.
