@@ -1,6 +1,11 @@
 import { createFileRoute } from "@tanstack/react-router";
 
-import { buildTryOnPrompt, isBodySilhouette, isTryOnScene } from "@/lib/try-on-prompt";
+import {
+  buildTryOnPrompt,
+  isBodySilhouette,
+  isTryOnScene,
+  type TryOnGarmentDetails,
+} from "@/lib/try-on-prompt";
 import {
   GARMENT_CUTS,
   GARMENT_FABRICS,
@@ -54,7 +59,7 @@ export const Route = createFileRoute("/api/try-on")({
         }
 
         const garmentId = incomingForm.get("garmentId");
-        let garmentDetails: { category: string; cut: string; fabric: string; color: string };
+        let garmentDetails: TryOnGarmentDetails;
 
         if (garmentId === "custom") {
           const category = incomingForm.get("customCategory");
@@ -76,9 +81,9 @@ export const Route = createFileRoute("/api/try-on")({
           if (!item) return jsonError("That wardrobe piece is no longer available.", 400);
           garmentDetails = {
             category: item.category,
-            cut: item.cut,
-            fabric: item.fabric,
-            color: item.color,
+            ...(item.sourceName
+              ? { listingName: item.name, retailer: item.sourceName }
+              : { cut: item.cut, fabric: item.fabric, color: item.color }),
           };
         } else {
           return jsonError("Choose a wardrobe piece or upload a garment image.", 400);

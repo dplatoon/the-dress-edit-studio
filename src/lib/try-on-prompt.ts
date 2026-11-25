@@ -16,9 +16,11 @@ export function isTryOnScene(value: string): value is TryOnScene {
 
 export type TryOnGarmentDetails = {
   category: string;
-  cut: string;
-  fabric: string;
-  color: string;
+  cut?: string;
+  fabric?: string;
+  color?: string;
+  listingName?: string;
+  retailer?: string;
 };
 
 export function buildTryOnPrompt(
@@ -31,6 +33,15 @@ export function buildTryOnPrompt(
     personReferenceMode === "face"
       ? "Reference image 1 is a face-only identity reference. Preserve the adult woman's facial identity, facial features, skin tone, and hairstyle. Generate a complete full-body adult figure from head to feet with an AI-created body and natural pose; body shape and proportions are imagined because the reference does not show them. Do not copy clothing from the face photo."
       : "Reference image 1 is a full-body studio model. Preserve her identity, facial features, skin tone, hairstyle, body proportions, pose, and camera angle as closely as possible.";
+  const listingGuidance = garment.listingName
+    ? `Reference image 2 is the exact product photo for the ${garment.retailer ? `${garment.retailer} ` : ""}listing titled “${garment.listingName}”. Use the listing title and retailer to identify the product, but use the photo as the visual source of truth. If text and photo disagree, follow the photo.`
+    : "Reference image 2 is the selected garment photo and the visual source of truth.";
+  const knownGarmentDetails = [
+    `Garment category: ${garment.category}.`,
+    ...(garment.cut ? [`Known silhouette: ${garment.cut}.`] : []),
+    ...(garment.fabric ? [`Known fabric: ${garment.fabric}.`] : []),
+    ...(garment.color ? [`Known color: ${garment.color}.`] : []),
+  ].join(" ");
   const silhouetteGuidance: Record<BodySilhouette, string> = {
     natural: "Use balanced, natural adult proportions without exaggeration.",
     curvy: "Use a curvy adult silhouette with a softly defined waist and natural, balanced fullness; avoid exaggeration.",
@@ -50,16 +61,19 @@ export function buildTryOnPrompt(
   };
   const settingGuidance =
     personReferenceMode === "face"
-      ? `Set the image in ${sceneGuidance[scene]}; use full-body editorial framing and no additional people.`
-      : `Set the image in ${sceneGuidance[scene]} while preserving the model's pose and camera angle; use full-body editorial framing and no additional people.`;
+      ? `Set only the background in ${sceneGuidance[scene]}; use full-body editorial framing and no additional people. The setting must not change the garment.`
+      : `Set only the background in ${sceneGuidance[scene]} while preserving the model's pose and camera angle; use full-body editorial framing and no additional people. The setting must not change the garment.`;
 
   return [
-    "Create a photorealistic luxury fashion catalog photograph showing an adult woman wearing the garment from the references.",
+    "Create a photorealistic luxury fashion catalog photograph showing an adult woman wearing the exact garment in reference image 2. This is a faithful virtual fitting, not a redesign.",
     personGuidance,
     ...(personReferenceMode === "face" ? [silhouetteGuidance[bodySilhouette]] : []),
-    `Reference image 2 is the garment: reproduce its ${garment.color} color, ${garment.cut} silhouette, ${garment.fabric} texture, neckline, seams, straps, hemline, and visible construction accurately.`,
-    "Fit the garment naturally to the generated or reference body with believable fabric tension, folds, and drape; preserve authentic skin tones and natural skin texture.",
+    listingGuidance,
+    knownGarmentDetails,
+    "Match every visible product detail in reference image 2: exact color and print, silhouette and length, neckline, sleeves or straps, cutouts, seams, closures, trim, embellishments, texture, and layering. Do not substitute, recolor, redesign, add, remove, or omit garment details. When written details are incomplete or conflict with the image, the product photo takes priority.",
+    "Fit the garment naturally to the generated or reference body without changing its design; keep the complete garment clearly visible and do not let hair, hands, accessories, or cropping hide distinguishing details. Preserve authentic skin tones and natural skin texture.",
     garmentGuidance,
+    "Priority order: preserve the exact garment first; then the person reference; then the selected scene. Adapt the pose and background around the garment, never the garment around the background.",
     settingGuidance,
   ].join(" ");
 }

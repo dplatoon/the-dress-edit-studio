@@ -35,6 +35,22 @@ describe("try-on prompt", () => {
     expect(prompt).toContain("fully opaque resortwear catalog look");
   });
 
+  it("uses a retailer listing title for identification but gives the product photo priority", () => {
+    const prompt = buildTryOnPrompt(
+      {
+        category: "Dresses",
+        listingName: "Celine Ribbed Mini Dress - White",
+        retailer: "Fashion Nova",
+      },
+      "face",
+    );
+
+    expect(prompt).toContain("exact product photo for the Fashion Nova listing");
+    expect(prompt).toContain("Celine Ribbed Mini Dress - White");
+    expect(prompt).toContain("If text and photo disagree, follow the photo.");
+    expect(prompt).toContain("Do not substitute, recolor, redesign, add, remove, or omit garment details.");
+  });
+
   it.each([
     ["natural", "balanced, natural adult proportions"],
     ["curvy", "curvy adult silhouette with a softly defined waist"],

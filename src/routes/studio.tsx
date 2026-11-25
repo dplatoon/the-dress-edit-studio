@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState, type ChangeEvent } from "react";
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { ArrowDownToLine, ArrowLeft, Check, ImagePlus, Sparkles, Upload } from "lucide-react";
+import { ArrowDownToLine, ArrowLeft, ArrowUpRight, Check, ImagePlus, Sparkles, Upload } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
@@ -280,18 +280,40 @@ function StudioPage() {
                 </Button>
               ) : null}
             </div>
-            <div className="flex flex-wrap items-center justify-between gap-3 border-b border-border py-4">
-              <div>
-                <p className="text-xs font-semibold uppercase text-muted-foreground">Selected look</p>
-                <p className="mt-1 font-medium">
-                  {uploadedGarment ? "Your garment" : selectedItem?.name ?? "Choose a piece"}
-                </p>
+            <div className="flex flex-col gap-3 border-b border-border py-4 sm:flex-row sm:items-center sm:justify-between">
+              <div className="flex min-w-0 items-center gap-3">
+                {activeGarmentImage ? (
+                  <img
+                    src={activeGarmentImage}
+                    alt=""
+                    className="aspect-[4/5] size-16 shrink-0 bg-muted object-contain"
+                  />
+                ) : null}
+                <div className="min-w-0">
+                  <p className="text-xs font-semibold uppercase text-muted-foreground">
+                    {uploadedGarment ? "Uploaded garment" : selectedItem?.productUrl ? "Selected product listing" : "Selected garment"}
+                  </p>
+                  <p className="mt-1 font-medium leading-5">
+                    {uploadedGarment ? uploadedGarment.name : selectedItem?.name ?? "Choose a piece"}
+                  </p>
+                  {uploadedGarment ? (
+                    <p className="mt-1 text-xs leading-5 text-muted-foreground">
+                      {customCategory} · {customCut} · {customFabric} · No retailer listing attached
+                    </p>
+                  ) : selectedItem ? (
+                    <p className="mt-1 text-xs leading-5 text-muted-foreground">
+                      {selectedItem.category} · {selectedItem.sourceName ?? "SÉRIE studio capsule"} ·{" "}
+                      {selectedItem.price ? `Catalog price ${selectedItem.price}` : "Price not listed"}
+                      {selectedItem.sourceName ? " · Retailer price may change" : ""}
+                    </p>
+                  ) : null}
+                </div>
               </div>
               {!uploadedGarment && selectedItem?.productUrl ? (
-                <Button asChild size="sm" variant="outline">
+                <Button asChild size="sm" variant="outline" className="shrink-0">
                   <a href={selectedItem.productUrl} target="_blank" rel="noopener noreferrer">
-                    Buy at {selectedItem.sourceName}
-                    {selectedItem.price ? ` · ${selectedItem.price}` : ""}
+                    View {selectedItem.sourceName ?? "retailer"} listing
+                    <ArrowUpRight aria-hidden="true" />
                   </a>
                 </Button>
               ) : null}
@@ -434,12 +456,14 @@ function StudioPage() {
                 {WARDROBE_ITEMS.map((item) => {
                   const isSelected = !uploadedGarment && selectedItemId === item.id;
                   return (
-                    <button
+                    <Button
                       key={item.id}
                       type="button"
+                      variant={isSelected ? "secondary" : "outline"}
                       aria-pressed={isSelected}
-                      className={`group flex min-w-0 items-center gap-2 border p-2 text-left transition-colors ${
-                        isSelected ? "border-primary bg-secondary" : "border-border hover:border-primary"
+                      aria-label={`Select ${item.name}, ${item.category}, ${item.sourceName ?? "SÉRIE studio capsule"}, ${item.price ?? "price not listed"}`}
+                      className={`group h-auto min-h-20 min-w-0 justify-start gap-2 rounded-none p-2 text-left ${
+                        isSelected ? "border-primary" : "hover:border-primary"
                       }`}
                       onClick={() => selectWardrobeItem(item.id)}
                     >
@@ -448,9 +472,14 @@ function StudioPage() {
                       </span>
                       <span className="min-w-0">
                         <span className="block truncate text-xs font-semibold">{item.name}</span>
-                        <span className="mt-1 block truncate text-[10px] text-muted-foreground">{item.category}</span>
+                        <span className="mt-1 block truncate text-[10px] text-muted-foreground">
+                          {item.category} · {item.sourceName ?? "SÉRIE capsule"}
+                        </span>
+                        <span className="mt-1 block truncate text-[10px] font-medium">
+                          {item.price ?? "Price not listed"}
+                        </span>
                       </span>
-                    </button>
+                    </Button>
                   );
                 })}
               </div>

@@ -10,3 +10,4 @@
 - [x] Adapt try-on to use a face-only photo to generate a complete figure in the selected dress or swimwear.
 - [x] Add body silhouette and background scene choices to the fitting room and generated prompt.
 - [x] Keep a stale bundle from blanking the studio: shell error boundary reloads once, then offers a recovery panel.
+- [x] Improve product-photo fidelity in AI try-ons and show exact retailer listing details in the fitting room.
