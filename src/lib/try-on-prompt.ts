@@ -31,7 +31,7 @@ export function buildTryOnPrompt(
 ) {
   const personGuidance =
     personReferenceMode === "face"
-      ? "Reference image 1 is a face-only identity reference. Preserve the adult woman's facial identity, facial features, skin tone, and hairstyle. Generate a complete full-body adult figure from head to feet with an AI-created body and natural pose; body shape and proportions are imagined because the reference does not show them. Do not copy clothing from the face photo."
+      ? "Reference image 1 is a face-only identity reference. Preserve the adult woman's exact facial identity and structure, including face shape, eye shape and spacing, brow arch, nose bridge and tip, lip shape, and facial proportions. Preserve her skin tone and undertone, hairline, hairstyle, hair texture, and hair color. Do not alter her age or ethnic features, and do not beautify, retouch, airbrush, or smooth her face. Keep natural skin texture and realistic lighting. Generate a complete full-body adult figure from head to feet with an AI-created body and natural pose; body shape and proportions are imagined because the reference does not show them. Do not copy clothing from the face photo."
       : "Reference image 1 is a full-body studio model. Preserve her identity, facial features, skin tone, hairstyle, body proportions, pose, and camera angle as closely as possible.";
   const listingGuidance = garment.listingName
     ? `Reference image 2 is the exact product photo for the ${garment.retailer ? `${garment.retailer} ` : ""}listing titled “${garment.listingName}”. Use the listing title and retailer to identify the product, but use the photo as the visual source of truth. If text and photo disagree, follow the photo.`

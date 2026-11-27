@@ -14,6 +14,22 @@ describe("try-on prompt", () => {
     expect(prompt).toContain("body shape and proportions are imagined");
   });
 
+  it("anchors face-only try-ons to facial landmarks, skin undertone, and hair details", () => {
+    const prompt = buildTryOnPrompt({ category: "Dresses" }, "face");
+
+    expect(prompt).toContain("eye shape and spacing, brow arch, nose bridge and tip, lip shape");
+    expect(prompt).toContain("skin tone and undertone");
+    expect(prompt).toContain("hairline, hairstyle, hair texture, and hair color");
+  });
+
+  it("forbids beautification and changes to natural or ethnic features", () => {
+    const prompt = buildTryOnPrompt({ category: "Dresses" }, "face");
+
+    expect(prompt).toContain("Do not alter her age or ethnic features");
+    expect(prompt).toContain("do not beautify, retouch, airbrush, or smooth her face");
+    expect(prompt).toContain("Keep natural skin texture and realistic lighting");
+  });
+
   it("preserves the preset model's full-body reference", () => {
     const prompt = buildTryOnPrompt(
       { category: "Eveningwear", cut: "column gown", fabric: "satin", color: "midnight" },

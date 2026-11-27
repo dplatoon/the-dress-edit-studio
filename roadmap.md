@@ -11,3 +11,5 @@
 - [x] Add body silhouette and background scene choices to the fitting room and generated prompt.
 - [x] Keep a stale bundle from blanking the studio: shell error boundary reloads once, then offers a recovery panel.
 - [x] Improve product-photo fidelity in AI try-ons and show exact retailer listing details in the fitting room.
+- [x] Anchor face-photo try-ons to facial landmarks, skin undertone, hair details, and natural features.
+- [x] Keep the active persona selected while switching garments in the fitting room session.
