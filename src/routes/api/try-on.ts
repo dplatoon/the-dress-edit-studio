@@ -1,4 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { importedListingSchema, storeForUrl } from "@/lib/catalog-import";
 
 import {
   buildTryOnPrompt,
@@ -61,7 +62,13 @@ export const Route = createFileRoute("/api/try-on")({
         const garmentId = incomingForm.get("garmentId");
         let garmentDetails: TryOnGarmentDetails;
 
-        if (garmentId === "custom") {
+        if (garmentId === "imported") {
+          let listing;
+          try { listing = importedListingSchema.safeParse(JSON.parse(String(incomingForm.get("importedListing")))); }
+          catch { return jsonError("The imported listing is invalid.", 400); }
+          if (!listing.success || storeForUrl(listing.data.productUrl)?.name !== listing.data.sourceName) return jsonError("Choose a supported imported product listing.", 400);
+          garmentDetails = { category: listing.data.category, listingName: listing.data.name, retailer: listing.data.sourceName };
+        } else if (garmentId === "custom") {
           const category = incomingForm.get("customCategory");
           const cut = incomingForm.get("customCut");
           const fabric = incomingForm.get("customFabric");

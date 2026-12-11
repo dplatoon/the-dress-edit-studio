@@ -5,7 +5,9 @@ import { ArrowUpRight, Heart, Search, Sparkles } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { SiteHeader } from "@/components/try-on/site-header";
-import { CATEGORIES, STUDIO_MODELS, WARDROBE_ITEMS, type WardrobeCategory } from "@/lib/wardrobe";
+import { ImportDresses } from "@/components/try-on/import-dresses";
+import { useWardrobe } from "@/components/try-on/wardrobe-provider";
+import { CATEGORIES, STUDIO_MODELS, type WardrobeCategory } from "@/lib/wardrobe";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -28,19 +30,20 @@ export const Route = createFileRoute("/")({
 });
 
 function WardrobePage() {
+  const { items } = useWardrobe();
   const [category, setCategory] = useState<"All pieces" | WardrobeCategory>("All pieces");
   const [search, setSearch] = useState("");
   const [savedIds, setSavedIds] = useState<string[]>([]);
 
   const filteredItems = useMemo(() => {
     const query = search.trim().toLowerCase();
-    return WARDROBE_ITEMS.filter((item) => {
+    return items.filter((item) => {
       const matchesCategory = category === "All pieces" || item.category === category;
       const matchesSearch =
         !query || `${item.name} ${item.note} ${item.category} ${item.color}`.toLowerCase().includes(query);
       return matchesCategory && matchesSearch;
     });
-  }, [category, search]);
+  }, [category, search, items]);
 
   function toggleSaved(id: string) {
     setSavedIds((current) =>
@@ -54,12 +57,13 @@ function WardrobePage() {
       <main className="mx-auto max-w-7xl px-4 pb-16 sm:px-6 lg:px-8">
         <section className="flex flex-col justify-between gap-6 border-b border-border py-9 sm:flex-row sm:items-end sm:py-12">
           <div>
-            <p className="text-xs font-semibold uppercase text-primary">The SÉRIE edit · {WARDROBE_ITEMS.length} pieces</p>
+            <p className="text-xs font-semibold uppercase text-primary">The SÉRIE edit · {items.length} pieces</p>
             <h1 className="mt-3 font-serif text-4xl leading-tight sm:text-5xl">The wardrobe</h1>
             <p className="mt-3 max-w-xl text-sm leading-6 text-muted-foreground">
               Dresses for the daylight, the long table, and the last song.
             </p>
           </div>
+          <div className="flex flex-wrap gap-2"><ImportDresses />
           <Button asChild variant="outline" className="w-fit">
             <Link to="/studio">
               <Sparkles aria-hidden="true" />
@@ -67,6 +71,7 @@ function WardrobePage() {
               <ArrowUpRight aria-hidden="true" />
             </Link>
           </Button>
+          </div>
         </section>
 
         <section className="flex flex-col gap-5 border-b border-border py-5 sm:flex-row sm:items-center sm:justify-between">

@@ -13,3 +13,4 @@
 - [x] Improve product-photo fidelity in AI try-ons and show exact retailer listing details in the fitting room.
 - [x] Anchor face-photo try-ons to facial landmarks, skin undertone, hair details, and natural features.
 - [x] Keep the active persona selected while switching garments in the fitting room session.
+- [ ] Add signed-in Firecrawl dress imports, browser-saved wardrobe items, and fitting-room support; verify a real import.

@@ -12,6 +12,7 @@ import { useEffect, type ReactNode } from "react";
 
 import appCss from "../styles.css?url";
 import { AuthProvider } from "@/components/auth/auth-provider";
+import { WardrobeProvider } from "@/components/try-on/wardrobe-provider";
 import { ShellErrorBoundary } from "@/components/try-on/shell-error-boundary";
 import { reportLovableError } from "../lib/lovable-error-reporting";
 import { clearBundleReloadFlag } from "../lib/bundle-recovery";
@@ -146,7 +147,7 @@ function RootComponent() {
     <QueryClientProvider client={queryClient}>
       <AuthProvider>
         {/* Required: nested routes render here. Removing <Outlet /> breaks all child routes. */}
-        <Outlet />
+        <WardrobeProvider><Outlet /></WardrobeProvider>
       </AuthProvider>
     </QueryClientProvider>
   );

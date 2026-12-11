@@ -6,6 +6,7 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { SiteHeader } from "@/components/try-on/site-header";
+import { useWardrobe } from "@/components/try-on/wardrobe-provider";
 import {
   BODY_SILHOUETTES,
   TRY_ON_SCENES,
@@ -19,7 +20,6 @@ import {
   GARMENT_CUTS,
   GARMENT_FABRICS,
   STUDIO_MODELS,
-  WARDROBE_ITEMS,
   isGarmentCut,
   isGarmentFabric,
   type WardrobeCategory,
@@ -91,9 +91,10 @@ async function assetAsFile(path: string, filename: string): Promise<File> {
 }
 
 function StudioPage() {
+  const { items } = useWardrobe();
   const search = Route.useSearch();
   const firstModel = STUDIO_MODELS[0];
-  const firstItem = WARDROBE_ITEMS[0];
+  const firstItem = items[0];
   const [selectedModelId, setSelectedModelId] = useState(firstModel?.id ?? "");
   const [selectedItemId, setSelectedItemId] = useState(firstItem?.id ?? "");
   const [uploadedPerson, setUploadedPerson] = useState<File | null>(null);
@@ -114,14 +115,14 @@ function StudioPage() {
   const garmentPreview = useObjectUrl(uploadedGarment);
 
   useEffect(() => {
-    if (search.look && WARDROBE_ITEMS.some((item) => item.id === search.look)) {
+    if (search.look && items.some((item) => item.id === search.look)) {
       setSelectedItemId(search.look);
       setUploadedGarment(null);
     }
-  }, [search.look]);
+  }, [search.look, items]);
 
   const selectedModel = STUDIO_MODELS.find((model) => model.id === selectedModelId) ?? firstModel;
-  const selectedItem = WARDROBE_ITEMS.find((item) => item.id === selectedItemId) ?? firstItem;
+  const selectedItem = items.find((item) => item.id === selectedItemId) ?? firstItem;
   const activeImage = resultImage ?? personPreview ?? selectedModel?.image ?? "";
   const activeGarmentImage = garmentPreview ?? (uploadedGarment ? "" : selectedItem?.image ?? "");
 
@@ -219,7 +220,10 @@ function StudioPage() {
         form.append("customCut", customCut);
         form.append("customFabric", customFabric);
       } else if (selectedItem) {
-        form.append("garmentId", selectedItem.id);
+        if (selectedItem.id.startsWith("imported-")) {
+          form.append("garmentId", "imported");
+          form.append("importedListing", JSON.stringify({ name: selectedItem.name, category: selectedItem.category, sourceName: selectedItem.sourceName, productUrl: selectedItem.productUrl, ...(selectedItem.price ? { price: selectedItem.price } : {}) }));
+        } else form.append("garmentId", selectedItem.id);
       }
 
       await streamImage("/api/try-on", form, (dataUrl, isFinal) => {
@@ -453,7 +457,7 @@ function StudioPage() {
                 <h2 className="mt-1 font-serif text-2xl">Choose a piece</h2>
               </div>
               <div className="grid max-h-96 grid-cols-2 gap-2 overflow-y-auto pr-1">
-                {WARDROBE_ITEMS.map((item) => {
+                {items.map((item) => {
                   const isSelected = !uploadedGarment && selectedItemId === item.id;
                   return (
                     <Button
